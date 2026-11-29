@@ -92,10 +92,8 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=shahidrashid1942 &show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidrashid1942 &layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
+  <img height="200" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img height="200" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
 </div>
 
 ---
