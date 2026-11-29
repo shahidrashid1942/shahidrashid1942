@@ -93,8 +93,8 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shahidrashid1942 &show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidrashid1942 &layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 </div>
 
@@ -104,7 +104,7 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=USERNAME&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=shahidrashid1942 &theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
 
 </div>
 
@@ -114,7 +114,7 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=400" alt="Languages Donut" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidrashid1942 &layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=400" alt="Languages Donut" />
 
 </div>
 
@@ -124,20 +124,9 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahidrashid1942 &theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 
 </div>
-
----
-
-## 📖 Beyond the Code
-
-> *"A reader lives a thousand lives before he dies."* ✨
-
-- 🐉 **Favourite genre:** Fantasy (epic, high, and a bit of dark)
-- 📚 **Currently reading:** *Your current book here*
-- ✍️ **Currently writing:** *A short title or one-line pitch of your story here*
-- 🗺️ **Favourite thing about fantasy:** Worldbuilding and well-crafted magic systems
 
 ---
 
@@ -147,8 +136,8 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <a href="https://www.linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://twitter.com/USERNAME"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="mailto:sr14201721@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://shahidrashid.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 
 <br/><br/>
 
