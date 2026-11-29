@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+YOUR+NAME+%F0%9F%91%8B;Full+Stack+Web+Developer;MERN+%7C+Python+%7C+React;Part-time+Fantasy+Fiction+Writer+%E2%9C%8D%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+SHAHID RASHID+%F0%9F%91%8B;Full+Stack+Web+Developer;MERN+%7C+Python+%7C+React;Part-time+Fantasy+Fiction+Writer+%E2%9C%8D%EF%B8%8F" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/USERNAME?label=Followers&style=for-the-badge&logo=github&color=7c3aed" alt="Followers" />
