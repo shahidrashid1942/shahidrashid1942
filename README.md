@@ -11,15 +11,7 @@
 
 ## 👨‍💻 About Me
 
-Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turning ideas into fast, clean, and good-looking web apps. 🚀
-
-- 🔭 I build with the **MERN stack**, **React**, **Python (Flask)**, and **Svelte**
-- 🎨 I enjoy crafting slick UIs with **TailwindCSS**, **DaisyUI**, **MUI**, and a dash of **GSAP** animation
-- ☁️ I deploy on **Vercel**, **Netlify**, and **Render**, with **Firebase** and **Supabase** on the backend
-- 📚 Off the keyboard, I'm a **bookworm**, mostly **fantasy novels** (give me a good magic system and a sprawling map any day)
-- ✍️ I also **write fiction**, building worlds, characters, and plots of my own
-- 🌱 Currently learning: **TypeScript** & **Next.js**
-- 💬 Ask me about: web dev, Python, fantasy book recs, or worldbuilding
+I'm SHAHID RASHID, a full stack web developer. Most of my work is in the MERN stack and React, with some Python and Flask on the side, and I've been getting into Svelte, TypeScript, and Next.js. I like building clean, fast interfaces and deploying them on platforms like Vercel, Netlify, and Render. When I'm not coding, I read a lot of fantasy and write a bit of fiction of my own.
 
 ---
 
