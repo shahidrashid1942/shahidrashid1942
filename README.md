@@ -92,8 +92,10 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="200" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
-  <img height="200" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
+
+<img height="200" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+<img height="200" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile Details" />
+
 </div>
 
 ---
@@ -102,7 +104,7 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=shahidrashid1942 &theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=shahidrashid1942&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
@@ -112,17 +114,8 @@ Hey there! I'm **SHAHID RASHID**, a **full stack web developer** who loves turni
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahidrashid1942 &layout=donut&theme=tokyonight&hide_border=true&langs_count=8&card_width=400" alt="Languages Donut" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahidrashid1942 &theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<img height="220" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Used Languages (by commits)" />
+<img height="220" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Languages (by repos)" />
 
 </div>
 
